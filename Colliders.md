@@ -1,0 +1,19 @@
+The following collider types are currently supported:
+
+<table>
+ <tr><td>           </td><td> Plane </td><td> Sphere </td><td> Box </td><td> Cylinder </td><td> Capsule </td><td> Cone </td><td> Heightmap </td></tr>
+ <tr><td> Plane     </td><td>       </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Sphere    </td><td>   ✓   </td><td>    ✓   </td><td>  ✓  </td><td>    !     </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Box       </td><td>   ✓   </td><td>    ✓   </td><td>  !  </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Cylinder  </td><td>   ✓   </td><td>    !   </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Capsule   </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Heightmap </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+</table>
+
+<table>
+ <tr><th colspan=2>Key</th></tr>
+ <tr><td>✓</td><td>Fully supported</td></tr>
+ <tr><td>!</td><td>Work in progress</td></tr>
+ <tr><td> </td><td>Not yet supported</td></tr>
+</table>
+
