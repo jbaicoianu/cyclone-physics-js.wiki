@@ -19,3 +19,12 @@ The following collider types are currently supported or planned:
  <tr><td>x</td><td>Won't be supported</td></tr>
 </table>
 
+
+Potential candidates for future colliders:
+ * Torus
+ * BSP
+ * n-gon
+
+References:
+ * Plane, sphere, box: http://procyclone.com/
+ * Cylinder: http://www10.informatik.uni-erlangen.de/Publications/Theses/2010/Suenkel_BA_10.pdf
