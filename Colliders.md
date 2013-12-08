@@ -2,7 +2,7 @@ The following collider types are currently supported or planned:
 
 <table>
  <tr><td>           </td><td> Plane </td><td> Sphere </td><td> Box </td><td> Cylinder </td><td> Capsule </td><td> Cone </td><td> Heightmap </td></tr>
- <tr><td> Plane     </td><td>  X    </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Plane     </td><td>  x    </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Sphere    </td><td>   ✓   </td><td>    ✓   </td><td>  ✓  </td><td>    !     </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Box       </td><td>   ✓   </td><td>    ✓   </td><td>  !  </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Cylinder  </td><td>   ✓   </td><td>    !   </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
@@ -16,6 +16,6 @@ The following collider types are currently supported or planned:
  <tr><td>✓</td><td>Fully supported</td></tr>
  <tr><td>!</td><td>Work in progress</td></tr>
  <tr><td> </td><td>Not yet supported</td></tr>
- <tr><td>X</td><td>Won't be supported</td></tr>
+ <tr><td>x</td><td>Won't be supported</td></tr>
 </table>
 
