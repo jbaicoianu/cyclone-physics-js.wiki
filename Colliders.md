@@ -3,9 +3,9 @@ The following collider types are currently supported or planned:
 <table>
  <tr><td>           </td><td> Plane </td><td> Sphere </td><td> Box </td><td> Cylinder </td><td> Capsule </td><td> Cone </td><td> Heightmap </td></tr>
  <tr><td> Plane     </td><td>  x    </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
- <tr><td> Sphere    </td><td>   ✓   </td><td>    ✓   </td><td>  ✓  </td><td>    !     </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Sphere    </td><td>   ✓   </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Box       </td><td>   ✓   </td><td>    ✓   </td><td>  !  </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
- <tr><td> Cylinder  </td><td>   ✓   </td><td>    !   </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Cylinder  </td><td>   ✓   </td><td>    ✓   </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Capsule   </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Cone      </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Heightmap </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
