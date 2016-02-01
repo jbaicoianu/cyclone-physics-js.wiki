@@ -1,14 +1,16 @@
 The following collider types are currently supported or planned:
 
 <table>
- <tr><td>           </td><td> Plane </td><td> Sphere </td><td> Box </td><td> Cylinder </td><td> Capsule </td><td> Cone </td><td> Heightmap </td></tr>
- <tr><td> Plane     </td><td>  x    </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
- <tr><td> Sphere    </td><td>   ✓   </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
- <tr><td> Box       </td><td>   ✓   </td><td>    ✓   </td><td>  !  </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
- <tr><td> Cylinder  </td><td>   ✓   </td><td>    ✓   </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
- <tr><td> Capsule   </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
- <tr><td> Cone      </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
- <tr><td> Heightmap </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td>           </td><td> Point </td><td> Triangle </td><td> Plane </td><td> Sphere </td><td> Box </td><td> Cylinder </td><td> Capsule </td><td> Cone </td><td> Heightmap </td></tr>
+ <tr><td> Point     </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Triangle  </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Plane     </td><td>       </td><td>          </td><td>   x   </td><td>    ✓   </td><td>  ✓ </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Sphere    </td><td>       </td><td>          </td><td>   ✓   </td><td>    ✓  </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Box       </td><td>       </td><td>          </td><td>   ✓   </td><td>    ✓  </td><td>  !  </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Cylinder  </td><td>       </td><td>          </td><td>   ✓   </td><td>    ✓  </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Capsule   </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Cone      </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td> Heightmap </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
 </table>
 
 <table>
@@ -24,6 +26,17 @@ Potential candidates for future colliders:
  * Torus
  * BSP
  * n-gon
+
+Helper functions TODO:
+ * point_point point_triangle point_plane point_sphere point_box point_cylinder point_capsule point_cone point_heightmap
+ * triangle_triangle triangle_plane triangle_sphere triangle_box triangle_cylinder triangle_capsule triangle_cone triangle_heightmap
+ * ~~plane_sphere~~ ~~plane_box~~ ~~plane_cylinder~~ plane_capsule plane_cone plane_heightmap
+ * ~~sphere_sphere~~ ~~sphere_box~~ ~~sphere_cylinder~~ sphere_capsule sphere_cone sphere_heightmap
+ * box_box box_cylinder box_capsule box_cone box_heightmap
+ * cylinder_cylinder cylinder_capsule cylinder_cone cylinder_heightmap
+ * capsule_capsule capsule_cone capsule_heightmap
+ * cone_cone cone_heightmap
+
 
 References:
  * Plane, sphere, box: http://procyclone.com/
