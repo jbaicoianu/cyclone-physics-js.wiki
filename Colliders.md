@@ -1,8 +1,8 @@
 The following collider types are currently supported or planned:
 
 <table>
- <tr><td>           </td><td> Point </td><td> Triangle </td><td> Plane </td><td> Sphere </td><td> Box </td><td> Cylinder </td><td> Capsule </td><td> Cone </td><td> Heightmap </td></tr>
- <tr><td> Point     </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
+ <tr><td>           </td><td> Vertex</td><td> Triangle </td><td> Plane </td><td> Sphere </td><td> Box </td><td> Cylinder </td><td> Capsule </td><td> Cone </td><td> Heightmap </td></tr>
+ <tr><td> Vertex    </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Triangle  </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Plane     </td><td>       </td><td>          </td><td>   x   </td><td>    ✓   </td><td>  ✓ </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
  <tr><td> Sphere    </td><td>       </td><td>          </td><td>   ✓   </td><td>    ✓  </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>           </td></tr>
@@ -28,7 +28,7 @@ Potential candidates for future colliders:
  * n-gon
 
 Helper functions TODO:
- * point_point point_triangle point_plane point_sphere point_box point_cylinder point_capsule point_cone point_heightmap
+ * vertex_vertex vertex_triangle ~~vertex_plane~~ vertex_sphere ~~vertex_box~~ vertex_cylinder vertex_capsule vertex_cone vertex_heightmap
  * triangle_triangle triangle_plane triangle_sphere triangle_box triangle_cylinder triangle_capsule triangle_cone triangle_heightmap
  * ~~plane_sphere~~ ~~plane_box~~ ~~plane_cylinder~~ plane_capsule plane_cone plane_heightmap
  * ~~sphere_sphere~~ ~~sphere_box~~ ~~sphere_cylinder~~ sphere_capsule sphere_cone sphere_heightmap
