@@ -1,4 +1,4 @@
-The following collider types are currently supported or planned:
+The following collider/intersection types are currently supported or planned:
 
 <table>
  <tr><td>           </td><td> Vertex</td><td> Triangle </td><td> Plane </td><td> Sphere </td><td> Box </td><td> Cylinder </td><td> Capsule </td><td> Cone </td><td> Mesh </td><td> Heightmap </td></tr>
