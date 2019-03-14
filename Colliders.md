@@ -25,8 +25,9 @@ The following collider/intersection types are currently supported or planned:
 
 Potential candidates for future colliders:
  * Torus
- * BSP
+ * BSP / Octrees
  * n-gon
+ * Convex hull
 
 Helper functions TODO:
  * vertex_vertex vertex_triangle ~~vertex_plane~~ vertex_sphere ~~vertex_box~~ vertex_cylinder vertex_capsule vertex_cone vertex_heightmap
