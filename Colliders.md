@@ -30,8 +30,8 @@ Potential candidates for future colliders:
  * Convex hull
 
 Helper functions TODO:
- * vertex_vertex vertex_triangle ~~vertex_plane~~ vertex_sphere ~~vertex_box~~ vertex_cylinder vertex_capsule vertex_cone vertex_heightmap
- * triangle_triangle triangle_plane triangle_sphere triangle_box triangle_cylinder triangle_capsule triangle_cone triangle_heightmap
+ * --vertex_vertex-- vertex_triangle ~~vertex_plane~~ --vertex_sphere-- ~~vertex_box~~ vertex_cylinder vertex_capsule vertex_cone vertex_heightmap
+ * triangle_triangle triangle_plane --triangle_sphere-- triangle_box triangle_cylinder triangle_capsule triangle_cone triangle_heightmap
  * ~~plane_sphere~~ ~~plane_box~~ ~~plane_cylinder~~ plane_capsule plane_cone plane_heightmap
  * ~~sphere_sphere~~ ~~sphere_box~~ ~~sphere_cylinder~~ ~~sphere_capsule~~ sphere_cone sphere_heightmap
  * box_box box_cylinder box_capsule box_cone box_heightmap
