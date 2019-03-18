@@ -2,8 +2,8 @@ The following collider/intersection types are currently supported or planned:
 
 <table>
  <tr><td>           </td><td> Vertex</td><td> Triangle </td><td> Plane </td><td> Sphere </td><td> Box </td><td> Cylinder </td><td> Capsule </td><td> Cone </td><td> Mesh </td><td> Heightmap </td></tr>
- <tr><td> Vertex    </td><td>   ✓   </td><td>          </td><td>   ✓   </td><td>    ✓   </td><td>  ✓  </td><td>          </td><td>         </td><td>      </td><td>      </td><td>           </td></tr>
- <tr><td> Triangle  </td><td>       </td><td>          </td><td>       </td><td>    ✓   </td><td>     </td><td>          </td><td>         </td><td>      </td><td>      </td><td>           </td></tr>
+ <tr><td> Vertex    </td><td>   ✓   </td><td>     ✓    </td><td>   ✓   </td><td>    ✓   </td><td>  ✓  </td><td>          </td><td>         </td><td>      </td><td>      </td><td>           </td></tr>
+ <tr><td> Triangle  </td><td>   ✓   </td><td>          </td><td>       </td><td>    ✓   </td><td>     </td><td>          </td><td>         </td><td>      </td><td>      </td><td>           </td></tr>
  <tr><td> Plane     </td><td>   ✓   </td><td>          </td><td>   x   </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>         </td><td>      </td><td>       </td><td>           </td></tr>
  <tr><td> Sphere    </td><td>   ✓   </td><td>     ✓    </td><td>   ✓   </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>    ✓    </td><td>      </td><td>   !   </td><td>           </td></tr>
  <tr><td> Box       </td><td>   ✓   </td><td>          </td><td>   ✓   </td><td>    ✓   </td><td>  !  </td><td>          </td><td>         </td><td>      </td><td>       </td><td>           </td></tr>
