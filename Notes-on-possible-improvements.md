@@ -24,5 +24,11 @@ The study of physics is already split up into various branches, so it makes sens
    - Unified space/time
    - Behaves the same as classical mechanics at low velocities, but relativity takes into account the effects of increased mass and time dilation as the travelling object approaches the speed of light
  - Quantum mechanics
+   - Subatomic behavior
+   - Probably the least applicable
  - Optics
+   - Lenses
+   - Lasers
+   - Atmospheric optics (Mie/Rayleigh scattering)
  - Engineering physics
+   - Materials science (tensile strength, compressive load, torsion, etc)
