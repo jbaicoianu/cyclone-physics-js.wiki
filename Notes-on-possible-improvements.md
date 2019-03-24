@@ -5,8 +5,10 @@ After several years of use, it's become clear that this way of doing things has 
 
 A better approach would be for the library to be restructured as a collection of generic physics and intersection solver functions and classes.  The usual game physics engine approach normally only implements basic Newtonian projectile physics, a collection of collision types/intersection tests, and some constraints - which is enough to make a world feel solid and active, but if you need more advanced types of forces, it's up to you to code them yourself.
 
+Traditional wisdom for game development has always been that real physics is too hard and too computationally expensive and that you get better results from faking it, but the faster computers get and the more people come to expect from their immersive experiences, the more it makes sense to use the real world as much as possible.
+
 ## Branches of Physics
-The study of physics is already split up into various branches, so it makes sense to organize things along thee same lines.  As mentioned above, traditional game physics engines are really only interested in classical mechanics, but we increasingly see games which turn other physical simulations into interesting and fun game elements.
+The study of physics is already split up into various branches, so it makes sense to organize things along these same lines.  As mentioned above, traditional game physics engines are really only interested in classical mechanics, but we increasingly see games which turn other physical simulations into interesting and fun game elements.
 
  - Classical mechanics
    - Projectile physics
