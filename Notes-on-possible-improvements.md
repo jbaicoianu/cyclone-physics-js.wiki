@@ -38,3 +38,10 @@ The study of physics is already split up into various branches, so it makes sens
    - Atmospheric optics (Mie/Rayleigh scattering)
  - Engineering physics
    - Materials science (tensile strength, compressive load, torsion, etc)
+
+## Existing Implementations
+Clearly a lot of work has been done already on computational simulation, and there must exist software that academics and different non-gaming industries use in the teaching, study, and practical applications of these various branches of science.  Let's explore some existing physics libraries / engines and see what already exists
+
+- Ammo.js / Bullet / ODE / PhysX: These are all gaming-specific physics engines, which do a terrific job of implementing simple Newtonian projectile physics, collision detection, and a platform for building some pretty advanced realtime simulations.  PhysX is probably the most complete, with simulations for things like smoke, fabric, and simple fluid dynamics, but most of these engines leave it up to applications to define more advanced force behavior.  Most give you a simple way to add a force to a rigid or soft body, but it's up to you to implement many of those forces yourself.  If you want to create a unique gameplay element around some physical phenomenon like gravity, lenses, electrical circuits, magnetism, or heat transfer - it's up to you to figure out for yourself.
+- SymPy Physics module: a Python library for symbolic mathematics.  Contains a number of modules implementing various scientific equation solvers, organized by branch https://docs.sympy.org/latest/modules/physics/index.html
+
