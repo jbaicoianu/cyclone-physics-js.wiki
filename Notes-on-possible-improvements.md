@@ -10,14 +10,19 @@ The study of physics is already split up into various branches, so it makes sens
 
  - Classical mechanics
    - Projectile physics
-   - Friction / drag
-   - Collision response
+   - Universal gravitation
  - Thermodynamics
    - Transfer of energy between objects
-   - Ideal gas law (pressure/volume/temperature)
    - State changes (ice => water => steam) 
+   - Ideal gas law (pressure/volume/temperature)
  - Electromagnetism
+   - Magnetic attraction/repulsion
+   - Friction / drag
+   - Collision response
+   - Electricity
  - Relativity
+   - Unified space/time
+   - Behaves the same as classical mechanics at low velocities, but relativity takes into account the effects of increased mass and time dilation as the travelling object approaches the speed of light
  - Quantum mechanics
  - Optics
  - Engineering physics
