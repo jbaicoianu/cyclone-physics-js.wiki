@@ -20,6 +20,9 @@ The study of physics is already split up into various branches, so it makes sens
    - Friction / drag
    - Collision response
    - Electricity
+ - Fluid dynamics
+   - liquid and gas flows
+   - Particle simulations
  - Relativity
    - Unified space/time
    - Behaves the same as classical mechanics at low velocities, but relativity takes into account the effects of increased mass and time dilation as the travelling object approaches the speed of light
