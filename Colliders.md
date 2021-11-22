@@ -8,7 +8,7 @@ The following collider/intersection types are currently supported or planned:
  <tr><td> Sphere    </td><td>   ✓   </td><td>     ✓    </td><td>   ✓   </td><td>    ✓   </td><td>  ✓  </td><td>    ✓     </td><td>    ✓    </td><td>      </td><td>   ✓   </td><td>           </td></tr>
  <tr><td> Box       </td><td>   ✓   </td><td>          </td><td>   ✓   </td><td>    ✓   </td><td>  !  </td><td>          </td><td>    !    </td><td>      </td><td>       </td><td>           </td></tr>
  <tr><td> Cylinder  </td><td>       </td><td>          </td><td>   ✓   </td><td>    ✓   </td><td>     </td><td>          </td><td>         </td><td>      </td><td>       </td><td>           </td></tr>
- <tr><td> Capsule   </td><td>   !   </td><td>     !    </td><td>       </td><td>    ✓   </td><td>  !  </td><td>          </td><td>    !    </td><td>      </td><td>   !   </td><td>           </td></tr>
+ <tr><td> Capsule   </td><td>   !   </td><td>     !    </td><td>       </td><td>    ✓   </td><td>  !  </td><td>          </td><td>    ✓    </td><td>      </td><td>   !   </td><td>           </td></tr>
  <tr><td> Cone      </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>       </td><td>           </td></tr>
  <tr><td> Mesh      </td><td>       </td><td>          </td><td>       </td><td>    ✓   </td><td>     </td><td>          </td><td>    !    </td><td>      </td><td>       </td><td>           </td></tr>
  <tr><td> Heightmap </td><td>       </td><td>          </td><td>       </td><td>        </td><td>     </td><td>          </td><td>         </td><td>      </td><td>       </td><td>           </td></tr>
